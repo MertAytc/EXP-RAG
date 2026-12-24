@@ -1,0 +1,44 @@
+# User supplied inputs, original guidelines and benchmark workbooks
+data/input/
+data/raw/
+*.pdf
+*.xlsx
+*.xls
+
+# Generated artifacts, vector databases and caches
+outputs/
+runs/
+artifacts/
+cache/
+*.sqlite
+*.sqlite3
+*.db
+*.faiss
+*.npy
+*.npz
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+graphify-out/
+src/graphify-out/
+**/__pycache__/
+*.py[cod]
+
+# Secrets and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*secret*
+
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db

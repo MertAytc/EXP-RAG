@@ -1,0 +1,13 @@
+numpy>=1.24.0
+rank-bm25>=0.2.2
+chromadb>=0.5.0
+ollama>=0.5.0
+sentence-transformers>=3.0.0
+transformers>=4.57.0
+openpyxl>=3.1.0
+PyMuPDF>=1.24.0
+torch
+nltk
+ragas==0.2.15
+openai
+langchain-core
