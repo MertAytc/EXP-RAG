@@ -21,7 +21,8 @@ cache/
 *.pt
 *.pth
 *.bin
-src/graphify-out/cache/
+graphify-out/
+src/graphify-out/
 **/__pycache__/
 *.py[cod]
 

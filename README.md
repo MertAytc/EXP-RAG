@@ -6,7 +6,7 @@ Reproducible research code for chunking and retrieval experiments on English phy
 
 This repository contains source code, experiment definitions and reproducibility instructions. It excludes original source guideline PDFs, input benchmark and metadata spreadsheets, local model weights, API credentials, vector databases, generated embeddings, cached model scores and result workbooks. See `.gitignore`.
 
-Inputs must be obtained through authorized local sources. Place guideline PDFs under `data/input/`. The experiment setup also expects the 200-question expert benchmark and a 20-column metadata workbook. Paths are configured in `src/audit.py`. These files are not included.
+Inputs must be obtained through authorized local sources. Place guideline PDFs under `data/input/`. The experiment setup also expects the 200-question expert benchmark and a 20-column metadata workbook. These files and dataset-specific paths are not included; configure their locations in your local run command or manifest.
 
 ## Environment
 
@@ -44,5 +44,3 @@ The first 100 questions are development data. Measurements are exploratory and h
 ## Source and redistribution
 
 Guideline PDFs and expert benchmark files are intentionally excluded. Confirm redistribution rights for inputs before use. No open-source license is declared. Add one after the repository owners select it.
-
-See [CHUNKING_DECISIONS.md](CHUNKING_DECISIONS.md) for chunking and metadata design.
